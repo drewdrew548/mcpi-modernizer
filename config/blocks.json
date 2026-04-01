@@ -1,0 +1,28 @@
+{
+  "blocks": [
+    {
+      "id": 33,
+      "name": "Piston",
+      "texture": {
+        "top": "piston_top_normal",
+        "bottom": "piston_bottom",
+        "side": "piston_side",
+        "front": "piston_top_normal"
+      },
+      "sound": "stone",
+      "creative_inventory": true
+    },
+    {
+      "id": 29,
+      "name": "Sticky Piston",
+      "texture": {
+        "top": "piston_top_sticky",
+        "bottom": "piston_bottom",
+        "side": "piston_side",
+        "front": "piston_top_sticky"
+      },
+      "sound": "stone",
+      "creative_inventory": true
+    }
+  ]
+}

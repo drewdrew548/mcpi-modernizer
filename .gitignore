@@ -1,0 +1,17 @@
+# Binaries that can't be redistributed (Mojang copyright)
+assets/terrain.png
+assets/items.png
+assets/overrides/images/blocks/*.png
+
+# vgmstream binary (user must download separately)
+scripts/vgmstream-cli
+scripts/vgmstream.tar.gz
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS files
+.DS_Store
+Thumbs.db

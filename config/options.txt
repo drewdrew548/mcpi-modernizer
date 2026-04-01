@@ -1,0 +1,10 @@
+mp_server_visible_default:1
+game_difficulty:2
+ctrl_invertmouse:0
+ctrl_islefthanded:0
+ctrl_usetouchscreen:0
+feedback_vibration:1
+gfx_ao:1
+gfx_fancygraphics:1
+gfx_anaglyph:0
+gfx_viewbobbing:1
